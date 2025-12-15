@@ -1,0 +1,1106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hanumantharaju K.R | Portfolio</title>
+  <link rel="icon" href="https://thumbs.dreamstime.com/b/anonymous-vector-icon-incognito-sign-privacy-concept-human-head-glitch-face-personal-data-security-illustration-gamer-profile-201386392.jpg">
+</head>
+<link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+<style>
+  body {
+    font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(120deg, #f8fafc 0%, #e2e8f0 100%);
+    color: #1e293b;
+    min-height: 100vh;
+    font-size: 1.1rem;
+    padding-top: 5rem;
+  }
+
+  nav {
+    border-radius: 0 0 1.5rem 1.5rem;
+    box-shadow: 0 4px 24px 0 rgba(0, 0, 0, 0.30);
+    background: linear-gradient(to right, #f8fafc, #e2e8f0, #f8fafc);
+    animation: navfade 1.2s cubic-bezier(.4, 0, .2, 1);
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 50;
+  }
+
+  .hamburger {
+    display: none;
+    background: none;
+    border: none;
+    color: #1e293b;
+    font-size: 1.5rem;
+    cursor: pointer;
+    padding: 0.5rem;
+  }
+
+  .header .logo {
+    display: block;
+    flex: none;
+    float: left;
+    font-size: 1.5em;
+    line-height: normal;
+    margin-top: 10px;
+    text-decoration: none;
+  }
+
+  .nav-links {
+    display: flex;
+  }
+
+  @media (max-width: 768px) {
+    .hamburger {
+      display: block;
+    }
+
+    .nav-links {
+      display: none;
+      flex-direction: column;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      right: 0;
+      background: linear-gradient(to right, #f8fafc, #e2e8f0, #f8fafc);
+      padding: 1rem;
+      box-shadow: 0 4px 24px 0 rgba(0, 0, 0, 0.10);
+    }
+
+    .nav-links.open {
+      display: flex;
+    }
+
+    .nav-links a,
+    .nav-links button {
+      margin: 0.5rem 0;
+    }
+  }
+
+  @keyframes navfade {
+    from {
+      opacity: 0;
+      transform: translateY(-30px);
+    }
+
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  .nav-link {
+    padding: 0.5rem 1.2rem;
+    border-radius: 0.5rem;
+    font-weight: 500;
+    color: #1e293b;
+    transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+    position: relative;
+  }
+
+  .nav-link:hover {
+    background: linear-gradient(90deg, #7c3aed 60%, #a855f7 100%);
+    color: #f0fdfa;
+    box-shadow: 0 2px 8px 0 rgba(124, 58, 237, 0.30);
+  }
+
+  .nav-link.active-nav {
+    background: none;
+    color: #7c3aed;
+    text-decoration: underline;
+    box-shadow: none;
+  }
+
+  .nav-link.active-nav:hover {
+    background: linear-gradient(90deg, #7c3aed 60%, #a855f7 100%);
+    color: #f0fdfa;
+    box-shadow: 0 2px 8px 0 rgba(124, 58, 237, 0.30);
+    text-decoration: none;
+  }
+
+  .section-card {
+    background: linear-gradient(120deg, #ffffff 60%, #f8fafc 100%);
+    border-radius: 1.2rem;
+    box-shadow: 0 2px 16px 0 rgba(0, 0, 0, 0.20);
+    padding: 2.2rem 1.7rem;
+    margin-bottom: 2.5rem;
+    transition: box-shadow 0.2s, transform 0.2s;
+    animation: fadein 1.2s cubic-bezier(.4, 0, .2, 1);
+  }
+
+  .section-card:hover {
+    box-shadow: 0 8px 32px 0 rgba(16, 185, 129, 0.18);
+    transform: translateY(-4px) scale(1.01);
+  }
+
+  @keyframes fadein {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+
+  h1 {
+    color: #1e293b;
+    letter-spacing: 1px;
+    font-size: 1.5rem;
+    font-weight: 800;
+    margin-bottom: 0.2em;
+  }
+
+  h2 {
+    color: #334155;
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+    font-weight: 700;
+  }
+
+  h3 {
+    color: #1e40af;
+    font-size: 1.5rem;
+    font-weight: 700;
+  }
+
+  .list-disc li {
+    margin-bottom: 0.4rem;
+  }
+
+  .text-accent {
+    color: #10b981;
+  }
+
+  .text-link,
+  .text-link:visited {
+    color: #0ea5e9;
+    text-decoration: underline;
+    font-weight: 500;
+    transition: color 0.2s;
+  }
+
+  .text-link:hover {
+    color: #0f766e;
+    text-decoration: underline wavy;
+  }
+
+  .btn-link {
+    display: inline-block;
+    background: linear-gradient(90deg, #10b981 60%, #0ea5e9 100%);
+    color: #fff;
+    border-radius: 0.5rem;
+    padding: 0.35rem 1.1rem;
+    font-weight: 600;
+    margin-right: 0.5rem;
+    margin-bottom: 0.3rem;
+    box-shadow: 0 2px 8px 0 rgba(16, 185, 129, 0.10);
+    transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+    text-decoration: none;
+  }
+
+  .btn-link:hover {
+    background: linear-gradient(90deg, #0ea5e9 60%, #10b981 100%);
+    color: #fff;
+    box-shadow: 0 4px 16px 0 rgba(16, 185, 129, 0.18);
+  }
+
+  .footer {
+    text-align: center;
+    color: #0f766e;
+    font-size: 1rem;
+    margin-top: 2.5rem;
+    padding-bottom: 1.5rem;
+    opacity: 0.8;
+  }
+
+  @media (max-width: 480px) {
+    nav .space-x-2>*+* {
+      margin-left: 0.5rem;
+    }
+
+    nav {
+      flex-direction: column;
+      align-items: flex-start;
+      padding: 0.5rem;
+    }
+
+    .nav-link {
+      padding: 0.25rem 0.5rem;
+      font-size: 0.9rem;
+    }
+
+    .section-card {
+      padding: 1rem 0.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    h1 {
+      font-size: 1.5rem;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+    }
+
+    h3 {
+      font-size: 1.5rem;
+    }
+
+    body {
+      font-size: 0.9rem;
+    }
+
+    .btn-link {
+      padding: 0.25rem 0.75rem;
+      font-size: 0.9rem;
+    }
+
+    .footer {
+      font-size: 0.8rem;
+      padding-bottom: 1rem;
+    }
+  }
+
+  @media (min-width: 481px) and (max-width: 768px) {
+    .section-card {
+      padding: 1.5rem 1rem;
+    }
+
+    nav {
+      padding: 0.75rem 1rem;
+    }
+
+    h1 {
+      font-size: 1.5rem;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+    }
+
+    h3 {
+      font-size: 1.5rem;
+    }
+
+    body {
+      font-size: 1rem;
+    }
+  }
+
+  @media (min-width: 769px) and (max-width: 1024px) {
+    .section-card {
+      padding: 2rem 1.5rem;
+    }
+
+    h1 {
+      font-size: 1.5rem;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+    }
+
+    h3 {
+      font-size: 1.5rem;
+    }
+  }
+
+  @media (min-width: 1025px) {
+    .section-card {
+      padding: 2.2rem 1.7rem;
+    }
+
+    h1 {
+      font-size: 1.5rem;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+    }
+
+    h3 {
+      font-size: 1.5rem;
+    }
+  }
+
+  /* Light Mode Styles */
+  body:not(.dark) {
+    background: linear-gradient(120deg, #f8fafc 0%, #e2e8f0 100%);
+    color: #1e293b;
+  }
+
+  /* Dark Mode Styles */
+  body.dark {
+    background: linear-gradient(120deg, #1e293b 0%, #334155 100%);
+    color: #f1f5f9;
+  }
+
+  body.dark .section-card {
+    background: linear-gradient(120deg, #334155 60%, #475569 100%);
+    color: #f1f5f9;
+  }
+
+  body.dark h1 {
+    color: #e2e8f0;
+  }
+
+  body.dark h2 {
+    color: #f1f5f9;
+  }
+
+  body.dark h3 {
+    color: #60a5fa;
+  }
+
+  body.dark .text-gray-700 {
+    color: #cbd5e1;
+  }
+
+  body.dark .text-gray-500 {
+    color: #94a3b8;
+  }
+
+  body.dark .bg-white {
+    background: #475569;
+    color: #f1f5f9;
+  }
+
+  body.dark input,
+  body.dark textarea {
+    background: #475569;
+    color: #f1f5f9;
+    border-color: #64748b;
+  }
+
+  body.dark input::placeholder,
+  body.dark textarea::placeholder {
+    color: #94a3b8;
+  }
+
+  body.dark .footer {
+    color: #e2e8f0;
+  }
+
+  .skill-card {
+    perspective: 1000px;
+    height: 120px;
+  }
+
+  .skill-card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    transition: transform 0.6s;
+    transform-style: preserve-3d;
+  }
+
+  .skill-card:hover .skill-card-inner {
+    transform: rotateY(180deg);
+  }
+
+  .skill-card-front,
+  .skill-card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+    border-radius: 0.5rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+  }
+
+  .skill-card-front {
+    background: #fff;
+  }
+
+  .skill-card-back {
+    background: linear-gradient(135deg, #10b981, #0ea5e9);
+    color: #fff;
+    transform: rotateY(180deg);
+  }
+
+  .skill-card-back p {
+    font-size: 0.875rem;
+    margin-top: 0.5rem;
+  }
+
+  body.dark .skill-card-front {
+    background: #475569;
+    color: #f1f5f9;
+  }
+
+  /* Education Section Styles */
+  .education-section {
+    margin-bottom: 2.5rem;
+  }
+
+  .education-heading {
+    font-size: 2rem;
+    color: #334155;
+    margin-bottom: 1rem;
+    font-weight: 700;
+  }
+
+  .education-card-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .education-card {
+    background: linear-gradient(120deg, #ffffff 60%, #f8fafc 100%);
+    border-radius: 1.2rem;
+    box-shadow: 0 2px 16px 0 rgba(0, 0, 0, 0.20);
+    padding: 2.2rem 1.7rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    transition: box-shadow 0.2s, transform 0.2s;
+    animation: fadein 1.2s cubic-bezier(.4, 0, .2, 1);
+  }
+
+  .education-card:hover {
+    box-shadow: 0 8px 32px 0 rgba(16, 185, 129, 0.18);
+    transform: translateX(-10px) translateY(-4px) scale(1.01);
+  }
+
+  .education-card-left {
+    flex-shrink: 0;
+  }
+
+  .education-roundedimg {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+
+  .education-icon {
+    font-size: 3rem;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #10b981, #0ea5e9);
+  }
+
+  .education-card-right {
+    flex: 1;
+  }
+
+  .education-text-school {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color:  #334155;
+    margin-bottom: 0.5rem;
+    line-height: 1.4;
+  }
+
+  .education-text-subHeader {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #334155;
+    margin-bottom: 0.5rem;
+    line-height: 1.4;
+  }
+
+  .education-text-duration {
+    color: #64748b;
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+    font-style: italic;
+  }
+
+  .education-text-desc {
+    color: #475569;
+    margin-bottom: 0.5rem;
+    line-height: 1.5;
+    font-size: 1.1rem;
+  }
+
+  .education-text-bullets ul {
+    list-style: disc;
+    margin-left: 1rem;
+  }
+
+  .subTitle {
+    color: #475569;
+    margin-bottom: 0.5rem;
+  }
+
+  .education-card-border {
+    height: 2px;
+    background: linear-gradient(90deg, #10b981 60%, #0ea5e9 100%);
+    margin-top: 1rem;
+    border-radius: 1px;
+    transition: height 0.2s;
+  }
+
+  /* Dark Mode for Education */
+  body.dark .education-card {
+    background: linear-gradient(120deg, #334155 60%, #475569 100%);
+    color: #f1f5f9;
+  }
+
+  body.dark .education-text-school {
+    color: #60a5fa;
+  }
+
+  body.dark .education-text-subHeader {
+    color: #f1f5f9;
+  }
+
+  body.dark .education-text-duration {
+    color: #94a3b8;
+  }
+
+  body.dark .education-text-desc {
+    color: #cbd5e1;
+  }
+
+  body.dark .subTitle {
+    color: #cbd5e1;
+  }
+
+</style>
+</head>
+
+<body>
+  <nav class="fixed top-0 w-full z-50 shadow-lg">
+    <div class="w-full px-6 py-4 flex justify-between items-center">
+      <span class="text-2xl font-bold tracking-wide text-gray-800">Hanumantharaju K.R</span>
+      <div class="flex items-center">
+        <div class="nav-links space-x-2 sm:space-x-6">
+          <a href="#home" class="nav-link">Home</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="#experience" class="nav-link">Experience</a>
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#contact" class="nav-link">Contact</a>
+          <button id="dark-mode-toggle" class="nav-link">🌙</button>
+        </div>
+        <button class="hamburger text-gray-800" id="hamburger-menu">☰</button>
+      </div>
+    </div>
+  </nav>
+  <div class="w-full px-4 py-6" id="home">
+    <!-- Hero Section -->
+    <header class="section-card mb-8 border-b-0 pb-0">
+      <div class="flex flex-col md:flex-row items-center justify-between">
+        <div class="md:w-1/2 text-center md:text-left">
+          <h1 class="text-4xl md:text-4xl font-bold mb-4">Full-Stack MERN Developer</h1>
+          <p class="text-lg text-gray-700 mb-6">
+            I'm Hanumantharaju K.R, a Full-Stack Developer who builds responsive, high-performance web applications
+            using MongoDB, Express, React, and Node.js. Let's turn your ideas into reality.
+          </p>
+          <div class="flex flex-col sm:flex-row justify-center md:justify-start space-y-2 sm:space-y-0 sm:space-x-4">
+            <a href="https://github.com/Raj-glitches/" class="btn-link">View My Work</a>
+            <a href="https://www.linkedin.com/in/hanumantharaju-k-r-25478928b/" class="btn-link">Let's Connect</a>
+            <a href="https://drive.google.com/file/d/1qv5Tm2nFCd8Cw6iyt09C6h8kUEAKHJAr/view?usp=drive_link"
+              class="btn-link" target="_blank">See My Resume</a>
+          </div>
+        </div>
+        <div class="md:w-1/2 mt-6 md:mt-0 flex justify-center">
+          <img
+            src="https://imagedelivery.net/xE-VtsYZUS2Y8MtLMcbXAg/4a05b139a21e91fdb87f/sm"
+            alt="Profile Image" class="w-48 h-48 rounded-full shadow-lg">
+        </div>
+      </div>
+    </header>
+  </div>
+  <div class="w-full px-4 py-6" id="about">
+    <!-- About -->
+    <section class="section-card">
+      <h2>About</h2>
+      <p class="text-gray-700 mb-4">I am a Full-Stack Developer with a focus on MERN stack, with experience in creating
+        dynamic and responsive web applications. I’ve worked on projects ranging from movie ticket booking systems to
+        currency converters and interactive web tools.</p>
+      <p class="text-gray-700 mb-4">My journey began with a deep interest in coding, and after completing an internship
+        in cybersecurity, I expanded my skill set to become proficient in web development. Throughout my learning, I’ve
+        adopted a problem-solving mindset and a passion for creating seamless user experiences.</p>
+      <p class="text-gray-700 mb-4">I specialize in:</p>
+      <ul class="list-disc list-inside text-gray-700 mb-4">
+        <li>Building responsive, scalable front-end applications using React and Tailwind CSS.</li>
+        <li>Crafting secure and efficient back-end systems with Node.js and Express.</li>
+        <li>Managing data and APIs through MongoDB and MySQL.</li>
+      </ul>
+      <p class="text-gray-700 mb-4">Whether it's debugging, optimizing performance, or collaborating on team projects, I
+        strive to write clean and maintainable code, always keeping the user experience in mind. I’m currently working
+        on several exciting projects and am always looking for opportunities to grow and learn new technologies.</p>
+      <p class="text-gray-700 mb-4">When I’m not coding, you can find me exploring new tech trends, tackling coding
+        challenges, or enjoying my downtime with some reading.</p>
+      <div class="education-section" id="education">
+        <h1 class="education-heading">Education</h1>
+        <div class="education-card-container">
+          <div>
+            <div class="react-reveal education-card"
+              style="animation-fill-mode: both; animation-duration: 1000ms; animation-delay: 0ms; animation-iteration-count: 1; opacity: 1; animation-name: react-reveal-486861326262343-2;">
+              <div class="education-card-left">
+                <img src="./kle-logo.webp" alt="KLE LOGO" class="float-right w-24 h-24 rounded-full mb-4">
+              </div>
+              <div class="education-card-right">
+                <h5 class="education-text-school">K.L.E SNC, Rajajinagar, BCA</h5>
+                <div class="education-text-details">
+                  <h5 class="education-text-subHeader">Candidate for Bachelors of Computer Science</h5>
+                  <p class="education-text-duration">Expected May 2026</p>
+                  <p class="education-text-desc"></p>
+                </div>
+              </div>
+            </div>
+            <div class="react-reveal education-card-border"
+              style="animation-fill-mode: both; animation-duration: 2000ms; animation-delay: 0ms; animation-iteration-count: 1; opacity: 1; animation-name: react-reveal-486861326262343-5;">
+            </div>
+          </div>
+          <div>
+            <div class="react-reveal education-card"
+              style="animation-fill-mode: both; animation-duration: 1000ms; animation-delay: 0ms; animation-iteration-count: 1; opacity: 1; animation-name: react-reveal-486861326262343-2;">
+              <div class="education-card-left">
+                <i class="fas fa-school education-icon"></i>
+              </div>
+              <div class="education-card-right">
+                <h5 class="education-text-school">Sri Vani P.U college, Bangalore, PUC</h5>
+                <div class="education-text-details">
+                  <h5 class="education-text-subHeader">Commerce - 85.5%</h5>
+                  <p class="education-text-duration">June 2023</p>
+                  <p class="education-text-desc"></p>
+                </div>
+              </div>
+            </div>
+            <div class="react-reveal education-card-border"
+              style="animation-fill-mode: both; animation-duration: 2000ms; animation-delay: 0ms; animation-iteration-count: 1; opacity: 1; animation-name: react-reveal-486861326262343-5;">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section-card">
+      <h2>Skills</h2>
+      <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4">
+        <!-- HTML -->
+        <div class="skill-card">
+          <div class="skill-card-inner">
+            <div class="skill-card-front">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5"
+                class="w-12 h-12 mx-auto mb-2">
+              <p class="text-gray-700 font-medium">HTML5</p>
+            </div>
+            <div class="skill-card-back">
+              <p>Markup language for structuring web pages</p>
+            </div>
+          </div>
+        </div>
+        <!-- CSS -->
+        <div class="skill-card">
+          <div class="skill-card-inner">
+            <div class="skill-card-front">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3"
+                class="w-12 h-12 mx-auto mb-2">
+              <p class="text-gray-700 font-medium">CSS3</p>
+            </div>
+            <div class="skill-card-back">
+              <p>Styling language for web design</p>
+            </div>
+          </div>
+        </div>
+        <!-- JavaScript -->
+        <div class="skill-card">
+          <div class="skill-card-inner">
+            <div class="skill-card-front">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+                alt="JavaScript" class="w-12 h-12 mx-auto mb-2">
+              <p class="text-gray-700 font-medium">JavaScript</p>
+            </div>
+            <div class="skill-card-back">
+              <p>Programming language for web interactivity</p>
+            </div>
+          </div>
+        </div>
+        <!-- MySQL -->
+        <div class="skill-card">
+          <div class="skill-card-inner">
+            <div class="skill-card-front">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL"
+                class="w-12 h-12 mx-auto mb-2">
+              <p class="text-gray-700 font-medium">MySQL</p>
+            </div>
+            <div class="skill-card-back">
+              <p>Relational database management system</p>
+            </div>
+          </div>
+        </div>
+        <!-- MongoDB -->
+        <div class="skill-card">
+          <div class="skill-card-inner">
+            <div class="skill-card-front">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB"
+                class="w-12 h-12 mx-auto mb-2">
+              <p class="text-gray-700 font-medium">MongoDB</p>
+            </div>
+            <div class="skill-card-back">
+              <p>NoSQL database for flexible data storage</p>
+            </div>
+          </div>
+        </div>
+        <!-- Java -->
+        <div class="skill-card">
+          <div class="skill-card-inner">
+            <div class="skill-card-front">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java"
+                class="w-12 h-12 mx-auto mb-2">
+              <p class="text-gray-700 font-medium">Java</p>
+            </div>
+            <div class="skill-card-back">
+              <p>Object-oriented programming language</p>
+            </div>
+          </div>
+        </div>
+        <!-- C -->
+        <div class="skill-card">
+          <div class="skill-card-inner">
+            <div class="skill-card-front">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C"
+                class="w-12 h-12 mx-auto mb-2">
+              <p class="text-gray-700 font-medium">C</p>
+            </div>
+            <div class="skill-card-back">
+              <p>Procedural programming language</p>
+            </div>
+          </div>
+        </div>
+        <!-- C++ -->
+        <div class="skill-card">
+          <div class="skill-card-inner">
+            <div class="skill-card-front">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++"
+                class="w-12 h-12 mx-auto mb-2">
+              <p class="text-gray-700 font-medium">C++</p>
+            </div>
+            <div class="skill-card-back">
+              <p>Object-oriented programming language with performance</p>
+            </div>
+          </div>
+        </div>
+        <!-- React -->
+        <div class="skill-card">
+          <div class="skill-card-inner">
+            <div class="skill-card-front">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React"
+                class="w-12 h-12 mx-auto mb-2">
+              <p class="text-gray-700 font-medium">React</p>
+            </div>
+            <div class="skill-card-back">
+              <p>JavaScript library for building user interfaces</p>
+            </div>
+          </div>
+        </div>
+        <!-- Node.js -->
+        <div class="skill-card">
+          <div class="skill-card-inner">
+            <div class="skill-card-front">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js"
+                class="w-12 h-12 mx-auto mb-2">
+              <p class="text-gray-700 font-medium">Node.js</p>
+            </div>
+            <div class="skill-card-back">
+              <p>JavaScript runtime for server-side development</p>
+            </div>
+          </div>
+        </div>
+        <!-- Tailwind CSS -->
+        <div class="skill-card">
+          <div class="skill-card-inner">
+            <div class="skill-card-front">
+              <img src="https://codekitapp.com/images/help/free-tailwind-icon@2x.png"
+                alt="Tailwind CSS" class="w-12 h-12 mx-auto mb-2">
+              <p class="text-gray-700 font-medium">Tailwind CSS</p>
+            </div>
+            <div class="skill-card-back">
+              <p>Utility-first CSS framework</p>
+            </div>
+          </div>
+        </div>
+        <!-- Git -->
+        <div class="skill-card">
+          <div class="skill-card-inner">
+            <div class="skill-card-front">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git"
+                class="w-12 h-12 mx-auto mb-2">
+              <p class="text-gray-700 font-medium">Git</p>
+            </div>
+            <div class="skill-card-back">
+              <p>Version control system</p>
+            </div>
+          </div>
+        </div>
+        <!-- GitHub -->
+        <div class="skill-card">
+          <div class="skill-card-inner">
+            <div class="skill-card-front">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub"
+                class="w-12 h-12 mx-auto mb-2">
+              <p class="text-gray-700 font-medium">GitHub</p>
+            </div>
+            <div class="skill-card-back">
+              <p>Platform for hosting and collaborating on Git repositories</p>
+            </div>
+          </div>
+        </div>
+        <!-- VS Code -->
+        <div class="skill-card">
+          <div class="skill-card-inner">
+            <div class="skill-card-front">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code"
+                class="w-12 h-12 mx-auto mb-2">
+              <p class="text-gray-700 font-medium">VS Code</p>
+            </div>
+            <div class="skill-card-back">
+              <p>Code editor developed by Microsoft</p>
+            </div>
+          </div>
+        </div>
+        <!-- npm -->
+        <div class="skill-card">
+          <div class="skill-card-inner">
+            <div class="skill-card-front">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" alt="npm"
+                class="w-12 h-12 mx-auto mb-2">
+              <p class="text-gray-700 font-medium">npm</p>
+            </div>
+            <div class="skill-card-back">
+              <p>Package manager for JavaScript</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="mt-4">
+        <span class="font-medium">Languages:</span> English, Kannada, Hindi
+      </div>
+    </section>
+
+  </div>
+  <div class="w-full px-4 py-6" id="experience">
+    <!-- Work Experience -->
+    <section class="section-card">
+      <h2>Work Experience</h2>
+      <div>
+        <img src="Cyber-Security.png" alt="Cyber Security Internship"
+          class="float-right w-24 h-24 rounded-full mb-4 ml-4">
+        <span class="font-medium">Cyber Security Intern, Center for Cyber Security Studies & Research (Remote)</span>
+        <span class="text-gray-500">Apr 2024 - Jun 2024</span>
+        <ul class="list-disc ml-6 text-gray-700 mt-1">
+          <li>Hands-on experience in threat analysis, ethical hacking, and network security.</li>
+          <li>Conducted digital forensics investigations and supported incident response initiatives.</li>
+          <li>Strengthened expertise in mitigating cyber threats and safeguarding digital assets.</li>
+          <li>Linux OS</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Certificate -->
+    <section class="section-card">
+      <h2>Certificate</h2>
+      <div>
+        <img src="Rooman.jpeg" alt="Rooman Technologies Logo" class="float-right w-24 h-24 rounded-full mb-4 ml-4">
+        <span class="font-medium">Application Developer, Skill India (Rooman Technologies Private Limited)</span> <span
+          class="text-gray-500">May 2024 – Aug 2024</span>
+        <h3 class="mt-4" style="color: #60a5fa;">Technical Skills & Knowledge</h3>
+        <ul class="list-disc ml-6 text-gray-700">
+          <li>Gained proficiency in full-stack web development using HTML, CSS, JavaScript, Java, MySQL.</li>
+          <li>Built responsive and accessible web applications using front-end frameworks such as React.</li>
+          <li>Implemented RESTful APIs for seamless communication between client and server.</li>
+          <li>Used version control tools (Git, GitHub) for collaborative development and project management.</li>
+        </ul>
+        <h3 class="mt-4" style="color: #60a5fa;">Soft Skills</h3>
+        <ul class="list-disc ml-6 text-gray-700">
+          <li>Strengthened problem-solving and debugging skills by resolving real-world development challenges.</li>
+          <li>Maintained clean, well-documented code and adhered to best practices for usability and performance.</li>
+          <li>Incorporated peer and mentor feedback to improve project quality and coding practices.</li>
+        </ul>
+      </div>
+    </section>
+  </div>
+  <div class="w-full px-4 py-6" id="projects">
+    <!-- Projects -->
+    <section class="section-card">
+      <h2>Project Details</h2>
+      <div class="space-y-6">
+        <!-- Ticket Booking Application -->
+        <div>
+          <h3>Ticket Booking Application
+            <a href="https://justickets.vercel.app/" class="btn-link">Site Link</a>
+            <a href="https://github.com/Raj-glitches/jusTickets" class="btn-link">Git Link</a>
+          </h3>
+          <ul class="list-disc ml-6 text-gray-700">
+            <li>Full-stack movie ticket booking system using React (Vite), Node.js, Express, MongoDB.</li>
+            <li>User/admin roles, secured RESTful APIs for movies, shows, bookings.</li>
+            <li>Dynamic UI: seat selection, show listings, booking management, admin dashboards.</li>
+            <li>Stripe payment gateway integration, webhook handling for payments.</li>
+            <li>Automated email confirmations via NodeMailer.</li>
+            <li>Modular backend: controllers, routes, models, middleware.</li>
+            <li>JWT-based authentication for protected API routes.</li>
+            <li>Asynchronous jobs with inngest for emails and payment events.</li>
+            <li>Deployed on Vercel with continuous deployment.</li>
+            <li>ESLint, responsive design for seamless UX across devices.</li>
+          </ul>
+        </div>
+        <!-- Currency Converter -->
+        <div>
+          <h3>Currency Converter
+            <a href="https://github.com/Raj-glitches/React-Projects/tree/main/CurrencyConverter" class="btn-link">Git
+              Link</a>
+          </h3>
+          <ul class="list-disc ml-6 text-gray-700">
+            <li>Responsive web app for real-time currency conversion using exchange rate APIs.</li>
+            <li>Dynamic currency selection, live rate fetching via API calls.</li>
+            <li>Built with React, Vite, Tailwind CSS for fast, responsive UI.</li>
+            <li>Error handling for API failures and invalid inputs.</li>
+          </ul>
+        </div>
+        <!-- Background Color Changer -->
+        <div>
+          <h3>Background Color Changer
+            <a href="https://github.com/Raj-glitches/React-Projects/tree/main/bgChanger" class="btn-link">Git Link</a>
+          </h3>
+          <ul class="list-disc ml-6 text-gray-700">
+            <li>Interactive tool for dynamic background color changes via web interface.</li>
+            <li>React state management for real-time color transitions.</li>
+            <li>Tailwind CSS for minimalist UI.</li>
+            <li>Beginner-friendly utility for DOM manipulation and event handling.</li>
+          </ul>
+        </div>
+        <!-- Password Generator -->
+        <div>
+          <h3>Password Generator
+            <a href="https://github.com/Raj-glitches/React-Projects/tree/main/passwordgenerator" class="btn-link">Git
+              Link</a>
+          </h3>
+          <ul class="list-disc ml-6 text-gray-700">
+            <li>Secure password generator with customizable options (length, special characters, etc.).</li>
+            <li>React hooks for state and random password generation.</li>
+            <li>Clipboard copy and password strength indicators.</li>
+            <li>Styled with Tailwind CSS, bundled with Vite.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </div>
+  <div class="w-full px-4 py-6" id="contact">
+
+    <!-- Contact -->
+    <section class="section-card">
+      <h2>Contact Me</h2>
+      <p class="text-gray-700 mb-4">I'd love to hear from you! Send me a message and I'll get back to you as soon as
+        possible.</p>
+      <form id="contact-form" class="space-y-4">
+        <div>
+          <label for="name" class="block text-sm font-medium text-gray-700">Name</label>
+          <input type="text" id="name" name="name" required
+            class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500">
+        </div>
+        <div>
+          <label for="email" class="block text-sm font-medium text-gray-700">Email</label>
+          <input type="email" id="email" name="email" required
+            class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500">
+        </div>
+        <div>
+          <label for="message" class="block text-sm font-medium text-gray-700">Message</label>
+          <textarea id="message" name="message" rows="4" required
+            class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"></textarea>
+        </div>
+        <button type="submit" class="btn-link">Send Message</button>
+      </form>
+    </section>
+  </div>
+  <footer class="footer">
+    <div class="flex justify-center space-x-6 mb-4">
+      <a href="https://github.com/Raj-glitches/" target="_blank"
+        class="text-2xl text-gray-600 hover:text-gray-800 transition-colors">
+        <i class="fab fa-github"></i>
+      </a>
+      <a href="mailto:hanumantharajukr06@gmail.com" class="text-2xl text-gray-600 hover:text-gray-800 transition-colors">
+        <i class="fas fa-envelope"></i>
+      </a>
+      <a href="https://www.linkedin.com/in/hanumantharaju-k-r-25478928b/" target="_blank"
+        class="text-2xl text-gray-600 hover:text-gray-800 transition-colors">
+        <i class="fab fa-linkedin"></i>
+      </a>
+    </div>
+    &copy; 2025 Hanumantharaju K.R &mdash; Portfolio. Crafted with passion.
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      // Hamburger menu toggle
+      const hamburger = document.getElementById('hamburger-menu');
+      const navLinks = document.querySelector('.nav-links');
+
+      hamburger.addEventListener('click', () => {
+        navLinks.classList.toggle('open');
+      });
+
+      // Dark mode toggle
+      const toggle = document.getElementById('dark-mode-toggle');
+      const body = document.body;
+
+      // Check for saved dark mode preference, default to light if not set
+      const darkMode = localStorage.getItem('darkMode');
+      if (darkMode === 'true') {
+        body.classList.add('dark');
+        toggle.textContent = '☀️';
+      } else {
+        toggle.textContent = '🌙';
+        localStorage.setItem('darkMode', 'false');
+      }
+
+      toggle.addEventListener('click', () => {
+        body.classList.toggle('dark');
+        const isDark = body.classList.contains('dark');
+        toggle.textContent = isDark ? '☀️' : '🌙';
+        localStorage.setItem('darkMode', isDark);
+      });
+
+      // Contact form handling
+      document.getElementById('contact-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        // Simple handling: alert and reset
+        alert('Thank you for your message! I\'ll get back to you soon.');
+        this.reset();
+      });
+
+      // Smooth scrolling for navigation links
+      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+          e.preventDefault();
+          document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+          });
+        });
+      });
+    });
+  </script>
+</body>
+
+</html>
